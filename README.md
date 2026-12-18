@@ -48,3 +48,4 @@ We use [Bugzilla](https://bugzilla.mozilla.org/enter_bug.cgi?product=support.moz
 <a href = "https://github.com/mozilla/kitsune/contributors">
   <img src = "https://contrib.rocks/image?repo=mozilla/kitsune"/>
 </a>
+ok
